@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- JDBC Driver -->
+        <property name="hibernate.connection.driver_class">
+            oracle.jdbc.OracleDriver
+        </property>
+
+        <!-- Database URL -->
+        <property name="hibernate.connection.url">
+            jdbc:oracle:thin:@localhost:1521:XE
+        </property>
+
+        <!-- DB Credentials -->
+        <property name="hibernate.connection.username">SYSTEM</property>
+        <property name="hibernate.connection.password">Poorvasri07*</property>
+
+        <!-- DO NOT specify dialect in Hibernate 6 (auto-detects) -->
+        <!-- <property name="hibernate.dialect">
+            org.hibernate.dialect.OracleDialect
+        </property> -->
+
+        <!-- Table handling -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Hide SQL in console -->
+        <property name="hibernate.show_sql">false</property>
+        <property name="hibernate.format_sql">false</property>
+
+        <!-- Entity Mapping -->
+        <mapping class="com.kce.bean.Appointment"/>
+
+    </session-factory>
+</hibernate-configuration>
